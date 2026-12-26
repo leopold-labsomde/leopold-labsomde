@@ -39,5 +39,7 @@ flowchart LR
 ## Certifications et formation
 
 - AIGP, CIPP/C, SC-500, SC-401, CySA+, Security+
-- SC-100 en préparation
+- SC-100
+- Baccalauréat Cybersecurité ( Université  Polytecthinique de Montréal )
 - Maîtrise en cybersécurité, UdeS (hiver 2027)
+- Certificat en Architecture et gestion de la cybersécurité
