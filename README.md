@@ -15,13 +15,12 @@ flowchart LR
 ```
 
 ## Projets
-
 | Projet | Ce qu’il démontre | Statut |
 | --- | --- | --- |
-| [GraphWarden](https://github.com/lalsomde/graphwarden) | Contrôler les actions d’un agent IA | En cours |
-| [Modèle de menaces Agent IA + RAG](https://github.com/lalsomde/ai-agent-rag-threat-model) | Anticiper les attaques | En cours |
-| [Proof Pack de gouvernance IA](https://github.com/lalsomde/ai-governance-proof-pack) | Relier les risques aux preuves d’audit | En cours |
-| [Décisions d’architecture](https://github.com/lalsomde/architecture-decisions) | Justifier les compromis | En cours |
+| GraphWarden | Contrôler les actions d’un agent IA | Prévu |
+| Modèle de menaces Agent IA + RAG | Anticiper les attaques | Prévu |
+| Proof Pack de gouvernance IA | Relier les risques aux preuves d’audit | Prévu |
+| Décisions d’architecture | Justifier les compromis | Prévu |
 
 ## Du risque à la preuve
 
