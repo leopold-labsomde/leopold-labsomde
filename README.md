@@ -40,6 +40,6 @@ flowchart LR
 
 - AIGP, CIPP/C, SC-500, SC-401, CySA+, Security+
 - SC-100
-- Baccalauréat Cybersecurité ( Université  Polytecthinique de Montréal )
-- Maîtrise en cybersécurité, UdeS (hiver 2027)
+- Baccalauréat Cybersecurité ( Université  Polytechnique de Montréal )
+- Maîtrise en cybersécurité, UdeS
 - Certificat en Architecture et gestion de la cybersécurité
