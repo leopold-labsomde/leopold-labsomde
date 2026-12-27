@@ -1,7 +1,6 @@
 # Architecture et gouvernance de l’IA
 
-Analyste en informatique (solutions collaboratives Microsoft 365). Mon portfolio montre
-comment encadrer un agent IA : identifier les risques, appliquer les contrôles, garder une preuve.
+Analyste en informatique (solutions collaboratives Microsoft 365). Mes dépôts montrent comment encadrer un agent IA : identifier les risques, appliquer les contrôles, garder une preuve.
 
 ## Architecture de référence d’un agent IA sécurisé
 
@@ -38,8 +37,8 @@ flowchart LR
 
 ## Certifications et formation
 
-- AIGP, CIPP/C, SC-500, SC-401, CySA+, Security+
-- SC-100
+- AIGP, CIPP/C, SC-500, SC-401, CySA+, Security+ , SC-100
+- Certificat en Architecture et gestion de la cybersécurité
 - Baccalauréat Cybersecurité ( Université  Polytechnique de Montréal )
 - Maîtrise en cybersécurité, UdeS
-- Certificat en Architecture et gestion de la cybersécurité
+
