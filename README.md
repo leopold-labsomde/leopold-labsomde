@@ -42,3 +42,4 @@ flowchart LR
 - Baccalauréat Cybersecurité ( Université  Polytechnique de Montréal )
 - Maîtrise en cybersécurité, UdeS
 
+Mise à jour.
